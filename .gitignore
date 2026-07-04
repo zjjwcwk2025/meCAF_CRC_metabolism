@@ -1,0 +1,50 @@
+# ===== Data (symlinks to large directories, not tracked) =====
+3_Data/
+4_Reference_Papers/
+
+# ===== Project memory (Claude internal) =====
+5_Memory/
+
+# ===== Manuscript drafts & compiled documents =====
+1_Manuscript/
+
+# ===== Large binary files =====
+*.tiff
+*.tif
+*.bmp
+*.rds
+*.h5ad
+*.h5
+*.rdata
+*.RData
+*.rda
+
+# ===== OS files =====
+.DS_Store
+Thumbs.db
+
+# ===== R =====
+.Rhistory
+.RData
+.Rproj.user
+.Renviron
+
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# ===== Logs & temp =====
+*.log
+*.aux
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+/tmp/
+
+# ===== Git =====
+.git/
